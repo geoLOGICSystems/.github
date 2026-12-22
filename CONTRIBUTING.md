@@ -5,7 +5,7 @@
 2. **Keep it small.** One story per pull request, short-lived branches, merged within two days.
 3. **Never push to main.** Every change goes through a pull request with one approval from a code
    owner. Never force-push a shared branch.
-4. **Fill in the template.** Done when, evidence, work type, decisions and AI assistance.
+4. **Fill in the pull request template**, if the repository has one.
 5. **Follow the repository's rules.** If it has an `AGENTS.md`, those rules apply to you and to any
    AI agent you use.
 6. **No secrets and no customer data** in code, tests, fixtures, logs or pull request text.
