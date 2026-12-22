@@ -1,6 +1,7 @@
 # Security
 
-If you find a security problem in a Geologic repository, do not open a pull request or post about
-it publicly. Email <SECURITY CONTACT EMAIL> with what you found and how to reproduce it.
+Geologic staff: report a security concern, such as exposed credentials, a suspected vulnerability or
+customer data where it should not be, to IT through the usual service desk. Do not discuss it in a
+pull request, an issue or a public channel.
 
-Geologic staff can also raise it directly with the IT team.
+All Geologic product repositories are private.
