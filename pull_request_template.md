@@ -26,6 +26,7 @@ ADR: <!-- link to docs/adr/NNNN-..., or "not needed because ..." -->
 Telemetry: <!-- new logs, metrics and usage events, or "none needed because ..." -->
 Feature flag: <!-- flag name and removal item, or "none: complete for users" -->
 Rollback: <!-- redeploy the previous version, or what else is needed -->
+Evals: <!-- for changes to AI prompts or models: the evaluation result, or "not applicable" -->
 
 ## AI assistance
 
