@@ -1,17 +1,13 @@
 # .github
 
-Organisation-wide defaults for Geologic repositories on GitHub. GitHub applies these files to every
-repository in the organisation that does not have its own copy.
-
-This repository is public, as GitHub requires for these defaults to apply. It holds nothing
-sensitive: templates and contribution guidance only. Rules, tools and product code live in private
-repositories.
+Organisation-wide files for Geologic repositories on GitHub. This repository is public, as GitHub
+requires, and holds nothing sensitive.
 
 | File | What it does |
 |---|---|
-| `pull_request_template.md` | The pull request description every repository starts with |
-| `ISSUE_TEMPLATE/config.yml` | Turns off blank issues; work is tracked in Jira |
-| `CONTRIBUTING.md` | How we contribute to any Geologic repository |
+| `CONTRIBUTING.md` | How we contribute to any Geologic repository. GitHub links to it from repositories without their own |
 | `SECURITY.md` | How to report a security problem |
 
-A repository overrides a default by adding its own file with the same name.
+Nothing here changes how an existing repository works. The pull request template and other files for
+the engineering standard live in `geoLOGICSystems/engineering-standards` and are adopted product by
+product.
